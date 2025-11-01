@@ -1,55 +1,56 @@
 📱 Visionary Agency — Mobile Homepage  
-A Mobile-First Creative Agency Website by MohammadAli Najafi
+A Mobile-First Creative Agency Website by MohammadAli Najafi*
 
 A modern, mobile-first homepage developed by **Mohammad Ali Najafi** as a core submission for the **Advanced Web Page Design** course.  
-This project demonstrates advanced understanding of responsive design principles, mobile UX standards, and professional UI/Front-End implementation.
+This project demonstrates advanced understanding of responsive design principles, **Tailwind CSS**, mobile UX standards, and professional UI/Front-End implementation.
 
 ---
 
 🎯 Project Overview  
 
 This project serves as the **mobile version** of the "Visionary Agency" website — a fictional creative and branding agency concept.  
-It focuses on delivering a **premium user experience on mobile screens** using a modern dark/light theme, interactive navigation, and visually balanced design elements.
+It focuses on delivering a **premium user experience on mobile screens**, combining the speed and structure of **Tailwind CSS** with clean, semantic HTML and vanilla JavaScript interactions.
 
 Key Highlights  
 - **Developer:** Mohammad Ali Najafi  
 - **Role Focus:** Front-End Developer / Mobile UX Designer  
 - **Design Approach:** Fully **Responsive** (Mobile-First Architecture)  
 - **Theme System:** Dual Theme Support (Dark & Light) implemented with JavaScript  
-- **Compliance:** Aligned with all project and content requirements defined by the instructor  
+- **Framework:** Built using **Tailwind CSS (CDN)** for rapid UI styling  
+- **Compliance:** Fully aligned with the instructor’s project requirements  
 
 ---
 
 ⚙️ Technology Stack & Layout
 
-This mobile homepage was crafted with precision, using a pure front-end stack for full browser compatibility.
-
 | Component | Technology | Rationale & Use Case |
 | :--- | :--- | :--- |
-| **Structure** | **HTML5 Semantic Markup** | Ensures meaningful content hierarchy and accessibility. |
-| **Styling** | **Pure CSS3 (Custom Styles)** | Designed without frameworks for complete creative control. |
-| **Interactivity** | **JavaScript (Vanilla)** | Handles theme toggle and mobile navigation (hamburger menu). |
-| **Layout System** | **Flexbox + Media Queries** | Used to achieve a fluid mobile-first experience. |
+| **Structure** | **HTML5 Semantic Markup** | Ensures meaningful, accessible, and SEO-friendly content. |
+| **Styling** | **Tailwind CSS (CDN)** | Accelerates development with responsive utility classes and modern design tokens. |
+| **Interactivity** | **Vanilla JavaScript** | Used for dark/light theme toggle and animated mobile navigation menu. |
+| **Layout System** | **Flexbox + Tailwind Utilities** | Enables fast, scalable layout creation for mobile and responsive views. |
 
 ---
 
 🎨 Design Philosophy & UX  
 
-The Visionary Mobile homepage reflects a **modern agency identity** with bold contrasts, soft shadows, and fluid touch-based interactions.
+The Visionary Mobile homepage represents a **modern agency brand identity** with smooth usability and a refined mobile experience.  
 
-- **Dark/Light Mode:** Seamless switching using a custom toggle with JS and CSS variables.  
-- **Touch Targets:** Buttons, icons, and links follow the 44px usability rule for comfortable touch interaction.  
-- **Information Flow:** Prioritizes hero content, services, pricing, and testimonials with stacked sections for mobile readability.  
-- **Visual Balance:** Rounded corners, glowing coral accents, and minimal white space enhance modern aesthetics.  
+- **Tailwind-Powered Styling:** Rapid styling using custom utility classes for spacing, color, and typography.  
+- **Dark/Light Mode:** Seamless theme switching handled through JavaScript + Tailwind’s dark variant.  
+- **Touch Targets:** Buttons, icons, and menus designed according to the 44px touch rule.  
+- **Visual Hierarchy:** Clear information structure with elegant section separation, ensuring easy readability on small screens.  
+- **Brand Identity:** Coral/orange accent tones combined with a dark, minimal interface to align with Visionary’s creative tone.  
 
 ---
 
 🧩 Features
-✅ Elegant mobile-first interface  
-✅ Dual theme support (Dark / Light)  
-✅ Animated hamburger navigation menu  
-✅ Smooth section transitions  
-✅ Responsive cards for services, projects, and blog posts  
+✅ Mobile-first responsive layout  
+✅ Built with Tailwind CSS (no external frameworks)  
+✅ Dual theme (Dark / Light) switcher  
+✅ Animated hamburger menu  
+✅ Smooth fade-in animations using Tailwind’s utility classes  
+✅ Optimized for touch and accessibility  
 ✅ Ready for GitHub Pages deployment  
 
 ---
@@ -60,9 +61,9 @@ The Visionary Mobile homepage reflects a **modern agency identity** with bold co
 
 Homepage_Mobile-MohammadAli Najafi/
 │
-├── index.html          # Main entry point
-├── style.css           # Custom CSS styles
-├── script.js           # JavaScript for theme & navigation
+├── index.html          # Main HTML structure with Tailwind utilities
+├── style.css           # Additional custom CSS (font & Tailwind configuration)
+├── script.js           # Theme and menu interactivity
 └── images/             # Assets and placeholders (hero, about, projects, blogs)
 
 ```
@@ -88,12 +89,12 @@ Homepage_Mobile-MohammadAli Najafi/
 
 ---
 
-🎓 Academic Details 
+🎓 Academic Details
 
 | Aspect | Detail |
 | :--- | :--- |
 | **Developed by** | Mohammad Ali Najafi |
 | **Course** | Advanced Web Page Design |
 | **Project Type** | Mobile-First Homepage (Visionary Agency) |
+| **Framework** | Tailwind CSS |
 | **University** | Shamsipour Technical and Vocational College |
-
