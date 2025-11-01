@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visionary Agency — صفحه اصلی</title>
+  <meta name="description" content="آژانس خلاقیت Visionary: برندینگ، کمپین و استراتژی داده‌محور" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            coral: {
+              50: '#fff3ed',
+              100: '#ffe4da',
+              200: '#ffc7b3',
+              300: '#ffa98c',
+              400: '#ff8b66',
+              500: '#ff6e3f',
+              600: '#ff612e',
+              700: '#e2541f',
+              800: '#b84319',
+              900: '#8f3514',
+            },
+          },
+          boxShadow: {
+            glow: '0 0 0 3px rgba(255,110,63,0.15), 0 8px 30px rgba(255,110,63,0.15)',
+          },
+          fontFamily: {
+            sans: ['Vazirmatn', 'system-ui', 'Segoe UI', 'Roboto', 'Arial'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100 font-sans selection:bg-coral-200 selection:text-gray-900 dark:selection:bg-coral-600/40 dark:selection:text-white">
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-50 border-b border-gray-200/70 bg-white/80 backdrop-blur dark:border-white/10 dark:bg-gray-900/80">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Primary">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="shrink-0 text-xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+          Visionary
+        </a>
+
+        <div class="flex items-center gap-2">
+          <!-- Theme Toggle -->
+          <button id="themeToggle" type="button" aria-label="تغییر تم" class="h-11 w-11 grid place-items-center rounded-full border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 active:scale-95 dark:border-white/10 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700 transition">
+            <span class="sr-only">تغییر تم</span>
+            <svg id="iconSun" class="h-5 w-5 hidden dark:inline-block" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 14.32l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM12 4V1h-0v3h0zm0 19v-3h0v3h0zM4 12H1v0h3v0zm19 0h-3v0h3v0zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zM19.16 6.76l1.4-1.4 1.8 1.79-1.41 1.41-1.79-1.8zM12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+            <svg id="iconMoon" class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.742 13.045A8.5 8.5 0 1111 3.258a7 7 0 109.742 9.787z"/></svg>
+          </button>
+
+          <!-- Hamburger -->
+          <button id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="باز کردن منو" class="h-11 w-11 grid place-items-center rounded-full border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 active:scale-95 dark:border-white/10 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700 transition">
+            <span class="sr-only">منو</span>
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden pt-2 pb-4">
+        <ul class="space-y-1 text-base">
+          <li><a class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-white/10" href="#">خانه</a></li>
+          <li><a class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-white/10" href="#services">خدمات</a></li>
+          <li><a class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-white/10" href="#about">درباره ما</a></li>
+          <li><a class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-white/10" href="#pricing">قیمت‌ها</a></li>
+          <li><a class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-white/10" href="#contact">تماس</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="content">
+    <!-- Hero -->
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-10 pb-12">
+      <div class="grid gap-8 md:grid-cols-2 md:items-center">
+        <div>
+          <h1 class="text-3xl font-black leading-9 sm:text-4xl sm:leading-[3rem]">
+            فراتر از دید: برند شما، شاهکار ما.
+          </h1>
+          <p class="mt-3 text-base leading-7 text-gray-600 dark:text-gray-300">
+            آژانس خلاقیت Visionary – جایی که استراتژی به هنر و هنر به سود تبدیل می‌شود.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#contact" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl bg-coral-600 px-5 py-3 text-white shadow hover:bg-coral-700 active:scale-95 focus:outline-none focus:ring-2 focus:ring-coral-400 dark:shadow-glow">
+              شروع پروژه
+            </a>
+            <a href="#portfolio" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-gray-300 bg-white px-5 py-3 text-gray-800 hover:bg-gray-50 active:scale-95 dark:border-white/15 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">
+              مشاهده نمونه کارها
+            </a>
+          </div>
+
+          <div class="mt-5 flex items-center gap-3 text-sm text-gray-600 dark:text-gray-300">
+            <div class="flex text-coral-600">
+              <span aria-hidden="true">★★★★★</span>
+              <span class="sr-only">۵ از ۵</span>
+            </div>
+            <span>بیش از ۸۰ مشتری در ۶ کشور جهان</span>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="aspect-square w-full overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-orange-50 to-coral-100 dark:from-gray-800 dark:to-gray-700 dark:border-white/10 grid place-items-center">
+            <img src="images/hero_visionary.png" alt="تصویر قهرمان (Placeholder)" class="h-full w-full object-cover mix-blend-multiply dark:opacity-90" />
+            <div class="pointer-events-none absolute inset-0 grid place-items-center">
+              <div class="flex items-center gap-2 text-coral-700/70 dark:text-coral-400/80">
+                <span class="inline-block h-10 w-10 rounded-xl bg-white/80 shadow dark:bg-gray-900/50"></span>
+                <span class="inline-block h-6 w-6 rounded-full bg-white/80 shadow dark:bg-gray-900/50"></span>
+                <span class="inline-block h-8 w-8 rounded-lg bg-white/80 shadow dark:bg-gray-900/50"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-6">
+        <h2 class="text-2xl font-extrabold">خدمات ما</h2>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">سه ستون اصلی برای رشد برند شما</p>
+      </header>
+
+      <div class="grid gap-4 md:grid-cols-3">
+        <article class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm hover:shadow-md dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow transition">
+          <div class="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-lg bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <span aria-hidden="true">◆</span>
+          </div>
+          <h3 class="font-bold">هویت‌سازی عمیق</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تعریف DNA برند و سیستم هویت بصری و کلامی.</p>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm hover:shadow-md dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow transition">
+          <div class="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-lg bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <span aria-hidden="true">▲</span>
+          </div>
+          <h3 class="font-bold">کمپین‌های پر بازده</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ایده، تولید و اجرای کمپین‌های یکپارچه.</p>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm hover:shadow-md dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow transition">
+          <div class="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-lg bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <span aria-hidden="true">●</span>
+          </div>
+          <h3 class="font-bold">استراتژی مبتنی بر داده</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تحلیل داده برای تصمیم‌های دقیق و قابل اندازه‌گیری.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why Visionary -->
+    <section id="why" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-6 text-center">
+        <h2 class="text-2xl font-extrabold">چرا <span class="text-coral-600">Visionary</span>؟</h2>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ما فقط یک آژانس نیستیم، شریک موفقیت شما هستیم.</p>
+      </header>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm ring-1 ring-transparent hover:shadow-md hover:ring-coral-200 transition dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v1H3zM6 10h2v8H6zM11 6h2v12h-2zM16 13h2v5h-2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold">استراتژی مبتنی بر داده</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تصمیم‌گیری هوشمند بر اساس تحلیل داده‌ها و پیش‌بینی بازار برای دستیابی به نتایج پایدار.</p>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm ring-1 ring-transparent hover:shadow-md hover:ring-coral-200 transition dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 6h5v2h-2.586L9 14.414 6.586 12 15 3.586V1h-2v5z"/><path d="M5 19h14v2H5z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold">کمپین‌های پر بازده</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">طراحی و اجرای کمپین‌های خلاقانه که نتایج قابل اندازه‌گیری و بازگشت سرمایه بالا ایجاد می‌کنند.</p>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm ring-1 ring-transparent hover:shadow-md hover:ring-coral-200 transition dark:border-white/10 dark:bg-gray-800 dark:hover:shadow-glow">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-coral-100 text-coral-700 dark:bg-coral-600/20 dark:text-coral-300">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2zM5 17l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold">هویت‌سازی عمیق</h3>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ساخت هویت منحصربه‌فرد با زبان بصری و کلامی یکپارچه که در ذهن مخاطب ماندگار می‌شود.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pricing (new) -->
+    <section id="pricing" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+      <header class="mb-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">
+          پکیج‌های <span class="text-coral-600">قیمت‌گذاری</span>
+        </h2>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+          پکیجی متناسب با نیاز و بودجه‌ی شما
+        </p>
+      </header>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <!-- Campaign X -->
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="text-center">
+            <h3 class="text-lg font-bold">Campaign X</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">کمپین جامع و حرفه‌ای</p>
+            <div class="mt-4 flex items-baseline justify-center gap-2">
+              <span class="text-5xl font-extrabold tracking-tight text-coral-600">۵۵</span>
+              <span class="text-sm text-gray-600 dark:text-gray-300">میلیون تومان</span>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm">
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>Full Brand همه موارد</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>کمپین تبلیغاتی کامل</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>تولید محتوای ویدیویی</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>مدیریت تبلیغات آنلاین</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>گزارش‌دهی هفتگی</span></li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center rounded-xl border border-gray-300 bg-white px-4 py-3 text-gray-800 hover:bg-gray-50 active:scale-95 dark:border-white/15 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">انتخاب پکیج</a>
+        </article>
+
+        <!-- Full Brand (featured) -->
+        <article class="relative rounded-2xl border-2 border-coral-500 bg-white p-6 shadow-sm shadow-coral-100/40 dark:border-coral-400/70 dark:bg-gray-800 dark:shadow-none">
+          <span class="absolute -top-3 right-5 rounded-full bg-coral-600 px-3 py-1 text-xs font-bold text-white shadow">محبوب‌ترین</span>
+          <div class="text-center">
+            <h3 class="text-lg font-bold">Full Brand</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">بسته کامل برندسازی</p>
+            <div class="mt-4 flex items-baseline justify-center gap-2">
+              <span class="text-5xl font-extrabold tracking-tight text-coral-600">۳۵</span>
+              <span class="text-sm text-gray-600 dark:text-gray-300">میلیون تومان</span>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm">
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>همه موارد Kickstart</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>طراحی وب‌سایت (۵ صفحه)</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>محتوای شبکه‌های اجتماعی</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>استراتژی بازاریابی</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>تحویل در ۴ هفته</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>پشتیبانی ۳ ماهه</span></li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-coral-600 px-4 py-3 text-white hover:bg-coral-700 active:scale-95">انتخاب پکیج</a>
+        </article>
+
+        <!-- Kickstart -->
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="text-center">
+            <h3 class="text-lg font-bold">Kickstart</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">شروع حرفه‌ای برند شما</p>
+            <div class="mt-4 flex items-baseline justify-center gap-2">
+              <span class="text-5xl font-extrabold tracking-tight text-coral-600">۱۵</span>
+              <span class="text-sm text-gray-600 dark:text-gray-300">میلیون تومان</span>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm">
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>طراحی هویت بصری پایه</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>لوگو و کارت ویزیت</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414ل-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>راهنمای استفاده از برند</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>۲ بار بازبینی</span></li>
+            <li class="flex items-start gap-2"><svg class="mt-0.5 h-5 w-5 text-coral-600" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 010 1.414l-7.5 7.5a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L8.5 12.586l6.793-6.793a1 1 0 011.414 0z"/></svg><span>تحویل در ۲ هفته</span></li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center rounded-xl border border-gray-300 bg-white px-4 py-3 text-gray-800 hover:bg-gray-50 active:scale-95 dark:border-white/15 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">انتخاب پکیج</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-3 flex items-end justify-between">
+        <div>
+          <h2 class="text-2xl font-extrabold">نمونه کارها</h2>
+          <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">مرور پروژه‌های منتخب</p>
+        </div>
+      </header>
+
+      <div class="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory [-webkit-overflow-scrolling:touch]">
+        <article class="min-w-[80%] sm:min-w-[340px] snap-start rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/project_1.jpg" alt="پروژه ۱ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">پروژه ۱</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">هویت برند برای استارتاپ فناوری.</p>
+          </div>
+        </article>
+
+        <article class="min-w-[80%] sm:min-w-[340px] snap-start rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/project_2.jpg" alt="پروژه ۲ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">پروژه ۲</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">کمپین تبلیغاتی برای برند خوراکی.</p>
+          </div>
+        </article>
+
+        <article class="min-w-[80%] sm:min-w-[340px] snap-start rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/project_3.jpg" alt="پروژه ۳ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">پروژه ۳</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">ری‌برندینگ کامل برای فروشگاه زنجیره‌ای.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-3">
+        <h2 class="text-2xl font-extrabold">وبلاگ Visionary</h2>
+        <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">دیدگاه‌ها و بینش‌های کاربردی</p>
+      </header>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/blog_1.jpg" alt="مقاله ۱ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">راهنمای سریع هویت برند</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">اصول ضروری که باید بدانید.</p>
+          </div>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/blog_2.jpg" alt="مقاله ۲ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">چگونه کمپین‌های موثر بسازیم؟</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">از ایده تا اجرا.</p>
+          </div>
+        </article>
+
+        <article class="rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <div class="aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-100 dark:bg-gray-700">
+            <img src="images/blog_3.jpg" alt="مقاله ۳ (Placeholder)" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold">داده‌ها راهنمای خلاقیت</h3>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">تصمیم‌گیری داده‌محور.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-6">
+        <h2 class="text-2xl font-extrabold">درباره Visionary</h2>
+      </header>
+
+      <div class="grid gap-6 md:grid-cols-2 md:items-start">
+        <div>
+          <p class="text-sm leading-7 text-gray-700 dark:text-gray-300">
+            Visionary تیمی بین‌رشته‌ای از استراتژیست‌ها، طراحان، تحلیل‌گران داده و تولیدکنندگان محتواست که با ترکیب تفکر
+            داده‌محور و خلاقیت، به برندها کمک می‌کند روایت اختصاصی و اثرگذار خود را خلق کنند. ما از تحقیقات عمقی مخاطب،
+            شناخت بازار و تحلیل رقبا آغاز می‌کنیم و با تعریف هویت، معماری پیام، سیستم بصری و اجرا در نقاط تماس، یک تجربه
+            منسجم برای کاربر می‌سازیم.
+          </p>
+          <p class="mt-4 text-sm leading-7 text-gray-700 dark:text-gray-300">
+            تمرکز ما بر نتایج قابل اندازه‌گیری است: از افزایش آگاهی و تعامل تا رشد فروش و وفاداری. رویکرد تکرارشونده ما
+            باعث می‌شود بر اساس داده‌های واقعی حرکت کنیم، فرضیات را اعتبارسنجی کنیم و دستاوردها را بهبود دهیم.
+          </p>
+          <ul class="mt-5 space-y-2 text-sm text-gray-700 dark:text-gray-300">
+            <li>– بیش از ۸۰ همکاری موفق در ۶ کشور</li>
+            <li>– سیستم هویت برند مقیاس‌پذیر و قابل توسعه</li>
+            <li>– کمپین‌های ۳۶۰ درجه با بازگشت سرمایه ملموس</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="aspect-[4/3] overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 dark:border-white/10 dark:bg-gray-800">
+            <img src="images/about_visionary.jpg" alt="تیم و فرایند Visionary" class="h-full w-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <header class="mb-6">
+        <h2 class="text-2xl font-extrabold">نظرات مشتریان</h2>
+      </header>
+
+      <div class="grid gap-4 md:grid-cols-2">
+        <figure class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <blockquote class="text-sm text-gray-700 dark:text-gray-300">«تیم Visionary از ابتدا تا انتها کنار ما بود. نتیجه، برندی یکپارچه و تاثیرگذار شد.»</blockquote>
+          <figcaption class="mt-3 text-xs text-gray-500 dark:text-gray-400">— مدیر مارکتینگ، استارتاپ A</figcaption>
+        </figure>
+
+        <figure class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-gray-800">
+          <blockquote class="text-sm text-gray-700 dark:text-gray-300">«کمپین ما رکورد فروش زد. اجرای دقیق و ایده‌های تازه.»</blockquote>
+          <figcaption class="mt-3 text-xs text-gray-500 dark:text-gray-400">— مدیر فروش، برند B</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="mt-10 border-t border-gray-200 bg-gray-50 dark:border-white/10 dark:bg-gray-950">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <section>
+          <h3 class="font-bold">تماس</h3>
+          <ul class="mt-3 space-y-2 text-sm text-gray-700 dark:text-gray-300">
+            <li>ایمیل: hello@visionary.agency</li>
+            <li>تلفن: 021-000000</li>
+            <li>تهران، ایران</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3 class="font-bold">شبکه‌های اجتماعی</h3>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a class="hover:text-coral-600" href="#" target="_blank" rel="noreferrer">اینستاگرام</a></li>
+            <li><a class="hover:text-coral-600" href="#" target="_blank" rel="noreferrer">لینکدین</a></li>
+            <li><a class="hover:text-coral-600" href="#" target="_blank" rel="noreferrer">توییتر</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3 class="font-bold">לینک‌ها</h3>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a class="hover:text-coral-600" href="#services">خدمات</a></li>
+            <li><a class="hover:text-coral-600" href="#pricing">قیمت‌ها</a></li>
+            <li><a class="hover:text-coral-600" href="#portfolio">نمونه‌کار</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3 class="font-bold">خبرنامه</h3>
+          <form class="mt-3 flex gap-2">
+            <label class="sr-only" for="email">ایمیل</label>
+            <input id="email" type="email" required placeholder="ایمیل شما" class="w-full rounded-xl border border-gray-300 bg-white px-3 py-3 text-sm placeholder:text-gray-400 focus:border-coral-500 focus:outline-none focus:ring-2 focus:ring-coral-200 dark:border-white/10 dark:bg-gray-800" />
+            <button type="submit" class="shrink-0 rounded-xl bg-coral-600 px-4 py-3 text-sm font-semibold text-white hover:bg-coral-700 active:scale-95">عضویت</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-between gap-3 border-t border-gray-200 pt-6 text-xs text-gray-500 dark:border-white/10 dark:text-gray-400 sm:flex-row">
+        <p>© 2025 Visionary Agency. تمامی حقوق محفوظ است.</p>
+        <a href="#" class="hover:text-coral-600">حریم خصوصی</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
